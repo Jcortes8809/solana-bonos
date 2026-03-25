@@ -1,0 +1,17 @@
+{
+  "/wallets/page": "app/wallets/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/bonos/page": "app/bonos/page.js",
+  "/bonos/[id]/page": "app/bonos/[id]/page.js",
+  "/api/bonos/[id]/balance/route": "app/api/bonos/[id]/balance/route.js",
+  "/api/auth/me/route": "app/api/auth/me/route.js",
+  "/api/bonos/[id]/claim-coupon/route": "app/api/bonos/[id]/claim-coupon/route.js",
+  "/api/bonos/route": "app/api/bonos/route.js",
+  "/api/bonos/[id]/coupon-claimed/route": "app/api/bonos/[id]/coupon-claimed/route.js",
+  "/api/bonos/[id]/bondistas/route": "app/api/bonos/[id]/bondistas/route.js",
+  "/portfolio/page": "app/portfolio/page.js",
+  "/api/balance/route": "app/api/balance/route.js",
+  "/api/portfolio/compras/route": "app/api/portfolio/compras/route.js",
+  "/login/page": "app/login/page.js",
+  "/api/auth/logout/route": "app/api/auth/logout/route.js"
+}
